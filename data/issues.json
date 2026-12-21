@@ -3,6 +3,10 @@
   "description": "Index der Kenia-Weekly-Ausgaben. Bei jeder neuen Veröffentlichung ergänzen.",
   "issues": [
     {
+      "id": "2026-12-21",
+      "metadata": "briefings/2026-12-21.json"
+    },
+    {
       "id": "2026-12-14",
       "metadata": "briefings/2026-12-14.json"
     },
