@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "description": "Thematischer Wissensindex. Grundlagenartikel sind als in Arbeit markiert, keine erfundenen Inhalte.",
+  "description": "Thematischer Wissensindex. Nur redaktionell fertiggestellte und mit Quellen belegte Grundlagenartikel werden angezeigt.",
   "chapters": [
     {
       "id": 1,
@@ -73,13 +73,17 @@
     {
       "id": "wissen-1-1",
       "chapter": 1,
-      "title": "Wahlsystem",
-      "summary": "Grundlagen, Entwicklungen und weiterführende Beiträge zu wahlsystem.",
-      "body": "## Überblick\n\nDieses Thema wird als eigenständiger Wissensbereich aufgebaut. Die bisherigen Wochenbriefings sind als ergänzende Quellen über die Kapitelübersicht erreichbar.\n\n## Wissensstand\n\nDie redaktionelle Aufbereitung und Quellenprüfung dieses Grundlagenartikels steht noch aus. Bis dahin werden keine ungeprüften Sachbehauptungen ergänzt.\n\n## Weiterführende Beiträge\n\nSiehe die zugehörigen Kapitel der veröffentlichten Wochenbriefings.",
-      "updated": "2026-11-02",
-      "status": "in_arbeit",
+      "title": "Wahlsystem und Wahlen 2027",
+      "summary": "Wie Kenia Präsident, Parlament und County-Vertretungen wählt und warum die Auszählung so wichtig ist.",
+      "body": "## Wie gewählt wird\n\nKenias Verfassung von 2010 legt den rechtlichen Rahmen für regelmässige allgemeine Wahlen fest. Gewählt werden unter anderem der Präsident, die gewählten Mitglieder der Nationalversammlung und des Senats sowie die County-Gouverneure und County-Versammlungen. Die Verfassung sieht grundsätzlich den zweiten Dienstag im August jedes fünften Jahres für die allgemeinen Wahlen vor. Für 2027 ist dies der 10. August.\n\n## Die Präsidentschaftswahl\n\nEin Kandidat muss nach Artikel 138 mehr als die Hälfte aller abgegebenen Stimmen erreichen und zugleich mindestens ein Viertel der Stimmen in jeweils mehr als der Hälfte der 47 Counties erhalten. Fehlt eine dieser Voraussetzungen, ist eine Stichwahl vorgesehen. Das nationale Gesamtergebnis allein reicht also nicht aus.\n\n## Wahltechnik richtig einordnen\n\nRegistrierung, Identifikation, Stimmabgabe, Auszählung und Übermittlung sind verschiedene Verfahrensschritte. Elektronische Hilfsmittel bei der Identifikation oder Übermittlung bedeuten nicht, dass jede Stimme elektronisch abgegeben wird. Eine Neuerung muss am gesamten überprüfbaren Verfahren gemessen werden.\n\n## Was 2027 besonders wichtig wird\n\nEntscheidend sind ein verlässliches Wählerregister, faire Beteiligung, ein überprüfbares Ergebnis und die Unabhängigkeit der Wahlbehörde. In der öffentlichen Debatte über die Beschaffung von Wahltechnik sollte zwischen belegten Mängeln, politischen Forderungen und noch offenen rechtlichen Fragen unterschieden werden.\n\nQuellen: [Verfassung von Kenia 2010, insbesondere Art. 81, 86, 101, 136, 138 (Parlament)](https://parliament.go.ke/sites/default/files/2025-04/The_Constitution_of_Kenya_2010.pdf).\n\nWeiterlesen: [Wahltechnik und langfristige Reform, 21.12.2026](https://brueschi.github.io/Kenia--App/#entry/2026-12-21/1); [Vergabestreit, 28.12.2026](https://brueschi.github.io/Kenia--App/#entry/2026-12-28/1).",
+      "updated": "2026-12-29",
+      "status": "complete",
       "tags": [
-        "Wahlsystem"
+        "Wahlen",
+        "Verfassung",
+        "Wahlsystem",
+        "IEBC",
+        "2027"
       ]
     },
     {
@@ -98,12 +102,15 @@
       "id": "wissen-1-3",
       "chapter": 1,
       "title": "Wahlbehörde IEBC",
-      "summary": "Grundlagen, Entwicklungen und weiterführende Beiträge zu wahlbehörde iebc.",
-      "body": "## Überblick\n\nDieses Thema wird als eigenständiger Wissensbereich aufgebaut. Die bisherigen Wochenbriefings sind als ergänzende Quellen über die Kapitelübersicht erreichbar.\n\n## Wissensstand\n\nDie redaktionelle Aufbereitung und Quellenprüfung dieses Grundlagenartikels steht noch aus. Bis dahin werden keine ungeprüften Sachbehauptungen ergänzt.\n\n## Weiterführende Beiträge\n\nSiehe die zugehörigen Kapitel der veröffentlichten Wochenbriefings.",
-      "updated": "2026-11-02",
-      "status": "in_arbeit",
+      "summary": "Mandat, Unabhängigkeit und Zuständigkeiten der Wahlkommission.",
+      "body": "## Aufgaben\n\nDie Independent Electoral and Boundaries Commission (IEBC) ist die durch Artikel 88 der Verfassung geschaffene Wahlkommission. Sie organisiert oder beaufsichtigt Wahlen und Referenden. Ihr Mandat umfasst unter anderem die fortlaufende Registrierung von Wahlberechtigten, die Pflege des Wählerregisters, Wählerbildung und die Abgrenzung von Wahlkreisen nach den verfassungsrechtlichen Regeln.\n\n## Verantwortung und Kontrolle\n\nDie Kommission muss sich an Verfassung und Gesetze halten. Sie kann bestimmte Konflikte vor der Wahl entscheiden, darunter Streitigkeiten über Kandidatennominierungen, nicht aber Beschwerden gegen bereits verkündete Wahlergebnisse. Diese gehören in die gesetzlich geregelten Rechtsverfahren.\n\nWahltechnik ist ein Teil ihres Auftrags. Auch die personelle Organisation, Schulung, Information der Öffentlichkeit und rechtlich korrekte Auszählung sind entscheidend.\n\n## Warum Vertrauen wichtig ist\n\nDie Unabhängigkeit der IEBC ist kein Freipass ohne Kontrolle. Sie ist eine Voraussetzung dafür, dass Entscheidungen nicht im Interesse einer einzelnen Partei getroffen werden. Gleichzeitig müssen ihre Verfahren für die Öffentlichkeit erklärbar und rechtlich überprüfbar sein. Politische Vorwürfe allein beweisen keine Wahlmanipulation.\n\nQuellen: [IEBC – offizielles Mandat](https://www.iebc.or.ke/iebc/?mandate=); [Kenya Law Reform Commission – Verfassung, Artikel 88](https://klrc.go.ke/index.php/constitution-of-kenya/120-chapter-seven-representation-of-the-people/171-part-2-independent-electoral-and-boundaries-commission-and-delimitation-of-electoral-units/255-88-independent-electoral-and-boundaries-commission).\n\nWeiterlesen: [Wahltechnik und langfristige Reform, 21.12.2026](https://brueschi.github.io/Kenia--App/#entry/2026-12-21/1); [Vergabestreit, 28.12.2026](https://brueschi.github.io/Kenia--App/#entry/2026-12-28/1).",
+      "updated": "2026-12-29",
+      "status": "complete",
       "tags": [
-        "Wahlbehörde IEBC"
+        "IEBC",
+        "Wahlbehörde",
+        "Wählerregister",
+        "Wahlen"
       ]
     },
     {
@@ -133,13 +140,17 @@
     {
       "id": "wissen-2-2",
       "chapter": 2,
-      "title": "Parlament",
-      "summary": "Grundlagen, Entwicklungen und weiterführende Beiträge zu parlament.",
-      "body": "## Überblick\n\nDieses Thema wird als eigenständiger Wissensbereich aufgebaut. Die bisherigen Wochenbriefings sind als ergänzende Quellen über die Kapitelübersicht erreichbar.\n\n## Wissensstand\n\nDie redaktionelle Aufbereitung und Quellenprüfung dieses Grundlagenartikels steht noch aus. Bis dahin werden keine ungeprüften Sachbehauptungen ergänzt.\n\n## Weiterführende Beiträge\n\nSiehe die zugehörigen Kapitel der veröffentlichten Wochenbriefings.",
-      "updated": "2026-11-02",
-      "status": "in_arbeit",
+      "title": "Parlament und Counties",
+      "summary": "Nationalversammlung, Senat und die 47 County-Regierungen im kenianischen Staatsaufbau.",
+      "body": "## Zwei Kammern\n\nDas nationale Parlament besteht seit der Verfassung von 2010 aus Nationalversammlung und Senat. Die Nationalversammlung beschliesst insbesondere nationale Gesetze, bewilligt Staatsausgaben und kontrolliert die nationale Regierung. Der Senat vertritt die Counties, befasst sich mit Gesetzen, die sie betreffen, und überwacht die ihnen zugewiesenen nationalen Mittel.\n\n## Dezentrale Regierung\n\nKenia hat 47 Counties mit jeweils einer County-Regierung und einer County-Versammlung. Zur County-Regierung gehört ein gewählter Gouverneur. Die County-Versammlung verabschiedet lokale Gesetze, kontrolliert die County-Exekutive und genehmigt den Haushalt. Welche Aufgaben national und welche lokal wahrgenommen werden, regelt die Verfassung.\n\n## Was das im Alltag bedeutet\n\nWenn etwa in Kisumu ein lokales Gesundheitsangebot oder eine Strasse diskutiert wird, ist wichtig, welche Regierungsebene für die betreffende Aufgabe tatsächlich zuständig ist. Eine Ankündigung nationaler Politiker bedeutet nicht automatisch, dass ein County sie umsetzt. Umgekehrt können finanzielle Zuweisungen der nationalen Ebene die Möglichkeiten der Counties beeinflussen.\n\nQuellen: [Kenianisches Parlament – Nationalversammlung und County-Versammlungen](https://www.parliament.go.ke/the-national-assembly/about/history); [Kenianisches Parlament – Aufgaben des Senats](https://www.parliament.go.ke/index.php/the-senate/about); [Verfassung 2010, insbesondere Art. 95, 96 und Kapitel 12](https://parliament.go.ke/sites/default/files/2025-04/The_Constitution_of_Kenya_2010.pdf).",
+      "updated": "2026-12-29",
+      "status": "complete",
       "tags": [
-        "Parlament"
+        "Parlament",
+        "Senat",
+        "Nationalversammlung",
+        "Counties",
+        "Dezentralisierung"
       ]
     },
     {
@@ -229,13 +240,17 @@
     {
       "id": "wissen-4-2",
       "chapter": 4,
-      "title": "Unabhängigkeit",
-      "summary": "Grundlagen, Entwicklungen und weiterführende Beiträge zu unabhängigkeit.",
-      "body": "## Überblick\n\nDieses Thema wird als eigenständiger Wissensbereich aufgebaut. Die bisherigen Wochenbriefings sind als ergänzende Quellen über die Kapitelübersicht erreichbar.\n\n## Wissensstand\n\nDie redaktionelle Aufbereitung und Quellenprüfung dieses Grundlagenartikels steht noch aus. Bis dahin werden keine ungeprüften Sachbehauptungen ergänzt.\n\n## Weiterführende Beiträge\n\nSiehe die zugehörigen Kapitel der veröffentlichten Wochenbriefings.",
-      "updated": "2026-11-02",
-      "status": "in_arbeit",
+      "title": "Madaraka, Uhuru und Jamhuri",
+      "summary": "Die drei Etappen vom Ende der Kolonialherrschaft zur Republik Kenia.",
+      "body": "## Drei wichtige Daten\n\n| Datum | Bedeutung |\n| --- | --- |\n| 1. Juni 1963 | Madaraka: innere Selbstverwaltung |\n| 12. Dezember 1963 | Uhuru: staatliche Unabhängigkeit |\n| 12. Dezember 1964 | Jamhuri: Gründung der Republik |\n\nAm 1. Juni 1963 wurde die innere Selbstverwaltung eingeführt. Jomo Kenyatta übernahm als Premierminister die Leitung der Regierung. Am 12. Dezember 1963 erlangte Kenia die volle staatliche Unabhängigkeit; zunächst blieb die britische Königin noch formelles Staatsoberhaupt. Ein Jahr später trat die republikanische Staatsordnung in Kraft, mit Jomo Kenyatta als Präsident.\n\n## Warum die Unterscheidung zählt\n\nMadaraka bezeichnet im politischen Zusammenhang die Selbstverwaltung, Uhuru die Freiheit beziehungsweise Unabhängigkeit, Jamhuri die Republik. Der Jamhuri Day am 12. Dezember erinnert daher an zwei unterschiedliche historische Wendepunkte. Die Staatsgründung beendete die koloniale Herrschaft, löste aber soziale und wirtschaftliche Konflikte, etwa rund um Land und politische Teilhabe, nicht sofort.\n\nDie offizielle Chronologie der Präsidentenbibliothek bietet einen Einstieg, nicht die gesamte Geschichte der Unabhängigkeitsbewegungen. Regionale Erfahrungen und der Beitrag von Frauen und lokalen Gemeinschaften sind ebenfalls wichtig.\n\nQuellen: [Kenianische Präsidentenbibliothek – Final steps to nationhood](https://www.presidentiallibrary.go.ke/index.php/blogs/final-steps-nationhood).\n\nWeiterlesen: [Warum Kenia zweimal am 12. Dezember Staatsgeschichte schrieb](https://brueschi.github.io/Kenia--App/#entry/2026-12-21/4).",
+      "updated": "2026-12-29",
+      "status": "complete",
       "tags": [
-        "Unabhängigkeit"
+        "Unabhängigkeit",
+        "Madaraka",
+        "Uhuru",
+        "Jamhuri",
+        "Geschichte"
       ]
     },
     {
@@ -325,13 +340,20 @@
     {
       "id": "wissen-6-2",
       "chapter": 6,
-      "title": "Kisumu und Nyanza",
-      "summary": "Grundlagen, Entwicklungen und weiterführende Beiträge zu kisumu und nyanza.",
-      "body": "## Überblick\n\nDieses Thema wird als eigenständiger Wissensbereich aufgebaut. Die bisherigen Wochenbriefings sind als ergänzende Quellen über die Kapitelübersicht erreichbar.\n\n## Wissensstand\n\nDie redaktionelle Aufbereitung und Quellenprüfung dieses Grundlagenartikels steht noch aus. Bis dahin werden keine ungeprüften Sachbehauptungen ergänzt.\n\n## Weiterführende Beiträge\n\nSiehe die zugehörigen Kapitel der veröffentlichten Wochenbriefings.",
-      "updated": "2026-11-02",
-      "status": "in_arbeit",
+      "title": "Kisumu, Nyanza und der Viktoriasee",
+      "summary": "Wirtschaft, Fischerei und regionale Entwicklung im Westen Kenias.",
+      "body": "## Region und Alltag\n\nKisumu ist ein wichtiges städtisches Zentrum an Kenias Ufer des Viktoriasees. Der See verbindet die Region wirtschaftlich mit Uganda und Tansania. Auch die Counties Siaya, Homa Bay und Migori haben Seeufer und Fischereigemeinden; Busia ist ebenfalls Teil der kenianischen Seeregion.\n\nFischerei bedeutet nicht nur Fangen und Verkauf von Fisch. Sie umfasst auch Transport, Lagerung, Verarbeitung, lokale Märkte und die damit verbundenen Arbeitsplätze. Kleine Fische wie Omena (Silbercypriniden), Tilapia und Nilbarsch haben unterschiedliche Bedeutung für Ernährung und Handel.\n\n## Gemeinsame Verantwortung\n\nFischbestände und Umweltprobleme machen nicht an Landesgrenzen halt. Die Lake Victoria Fisheries Organization (LVFO) koordiniert innerhalb der Ostafrikanischen Gemeinschaft die nachhaltige Nutzung der Fischerei- und Aquakulturressourcen. Dazu gehören gemeinsame Regeln, Forschung und Massnahmen zum Schutz der Bestände.\n\n## Entwicklung ist mehr als Infrastruktur\n\nKühlanlagen und bessere Anlandestellen können Verluste verringern und die Verhandlungsposition kleinerer Betriebe verbessern. Ob solche Projekte den Fischereigemeinden tatsächlich helfen, hängt unter anderem vom Zugang zu Anlagen, den Nutzungsgebühren, den Marktbedingungen und der Nachhaltigkeit ab. Insbesondere die Arbeit von Händlerinnen und kleineren Betrieben sollte mitgedacht werden.\n\nQuellen: [Lake Victoria Fisheries Organization – Mandat und Hintergrund](https://www.lvfo.org/content/background); [LVFO – Small Fish Project in Migori](https://lvsfp.lvfo.org/empowering-women-and-youth-through-small-fish-advocacy-in-kenya/); [KBC, 21. Dezember 2026 – Investitionsprogramm](https://www.kbc.co.ke/ruto-announces-ksh32b-plan-to-transform-lake-victoria-fisheries/).\n\nWeiterlesen: [Fischereiwirtschaft, Ausgabe vom 28.12.2026](https://brueschi.github.io/Kenia--App/#entry/2026-12-28/6).",
+      "updated": "2026-12-29",
+      "status": "complete",
       "tags": [
-        "Kisumu und Nyanza"
+        "Nyanza",
+        "Kisumu",
+        "Siaya",
+        "Homa Bay",
+        "Migori",
+        "Viktoriasee",
+        "Fischerei",
+        "Luo"
       ]
     },
     {
