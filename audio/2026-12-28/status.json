@@ -1,24 +1,22 @@
 {
   "version": 1,
   "issue_id": "2026-12-28",
-  "source_sha256": "f23b7f7fba76fcdc999c80aa0b57a7395902165df7c35593e71c01903cc73527",
+  "source_sha256": "b48ba826393967cebd85ed2d0ddf475ccc2437ac5109a09b7e3067d73ff07e8c",
   "voice": "de_DE-thorsten-medium",
   "assets": {
     "kapitel-1.mp3": {
       "state": "ready",
-      "source_sha256": "4aa660c35da75153134fdcd65996144d3b97dd4e7e645f6d870cd8c18c0c703c",
-      "sha256": "cf9442d6aecb9d971516932b5a3a0dcf6b44cb3474fc909ccfbf2fea7f0f71c3",
-      "bytes": 1605215,
-      "duration": 200.551,
-      "legacy_verified": true
+      "source_sha256": "7da4af73741ec2f223889947637969384bd1c806c83fe797fa86eb0d3370a95e",
+      "sha256": "b830cc73ee3c886683caea5d25567bf826ffd91335d6dae1fedb0e0f4349f741",
+      "bytes": 1581600,
+      "duration": 197.613
     },
     "kapitel-2.mp3": {
       "state": "ready",
-      "source_sha256": "52e7d3b1b974d25646d273b05b8dd1dd8ab582513207b2e177f69038873ff579",
-      "sha256": "a52760114cb392e5be0113f347b95e97e5ce6da6cbff55724f108efe49cf9254",
-      "bytes": 1297597,
-      "duration": 162.099,
-      "legacy_verified": true
+      "source_sha256": "aa078bb6298911dc08366ee24c8b4ae0b02edc4ea568ae282c462c68a67cba0f",
+      "sha256": "edcab9b56f0e63cfdabe848fb9d255411536849fd7260d89fa021dd464696915",
+      "bytes": 1302194,
+      "duration": 162.679
     },
     "kapitel-3.mp3": {
       "state": "ready",
@@ -38,11 +36,10 @@
     },
     "kapitel-5.mp3": {
       "state": "ready",
-      "source_sha256": "5940edc3fcaea4a37aa06aec794a8039ab353ea6d6078eaf8fafe9f38b2b367b",
-      "sha256": "55c329bf260b0aaaa3198b26c7b0bea5ec9cfcb77050dc1bbb86d45262f8a723",
-      "bytes": 1411491,
-      "duration": 176.344,
-      "legacy_verified": true
+      "source_sha256": "e10109ef3c317aa2ec3c2420b2453ec36ad1695a5f0ecf8253e28875c6371208",
+      "sha256": "6e399129ea4e815e5c85fbf0cf6839ff281ffaad64388a70eef8f065d1f3fea5",
+      "bytes": 1458929,
+      "duration": 182.265
     },
     "kapitel-6.mp3": {
       "state": "ready",
@@ -54,11 +51,10 @@
     },
     "gesamtausgabe.mp3": {
       "state": "ready",
-      "source_sha256": "6c2c90482e33004320f991409c2b913b610a2d69e55802082294ba065adff0d5",
-      "sha256": "e5775ac1ee387c477ff31b3a342fca5f0ce06dd3b5829fea779f03b66faba253",
-      "bytes": 8184935,
-      "duration": 1023.028,
-      "legacy_verified": true
+      "source_sha256": "508a78089c55e55fdcaeccc322b17a5a53e805dbadfd181fe322259d0ee5d7b9",
+      "sha256": "f26b9fef5dd1e7d765238ca11831fc2b976e2b0986e95a6a8a73886c2ea4d706",
+      "bytes": 8213355,
+      "duration": 1026.58
     }
   },
   "state": "ready"
