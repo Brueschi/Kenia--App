@@ -87,3 +87,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,[t
 .archive-card{display:block;text-decoration:none;color:var(--ink)}.archive-card:hover{border-color:var(--link)}.archive-card h3 span{color:var(--link)}.archive-card h3{font-weight:650}
 /* Contrast correction for the light foundation-card summary on its tinted background. */
 @media(prefers-color-scheme:light){:root{--muted:#566760}}
+
+/* Source-driven statistical comparison. Exact values are visible; arrows mark lower bounds. */
+.stat-comparison{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;margin:12px 0 18px;padding:13px 15px;max-width:570px}
+.stat-comparison figcaption{font-weight:750;font-size:.92rem;line-height:1.4;margin:0 0 9px}.stat-chart{display:grid;gap:8px}.stat-label{display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:.88rem;line-height:1.35;margin:0 0 5px}.stat-label strong{white-space:nowrap;color:var(--link)}
+.stat-track{height:16px;position:relative;background:var(--soft);border:1px solid var(--line);border-radius:4px}.stat-bar{display:block;height:100%;background:#286648;border-radius:3px;position:relative}.stat-bar.lower-bound::after{content:"";position:absolute;right:-9px;top:0;width:0;height:0;border-top:7px solid transparent;border-bottom:7px solid transparent;border-left:9px solid #286648}
+.stat-axis{display:flex;justify-content:space-between;color:var(--muted);font-size:.72rem;line-height:1.2;gap:4px}.article .stat-note,.stat-note{font-size:.78rem;line-height:1.35;color:var(--muted);margin:9px 0 0}
+@media(prefers-color-scheme:dark){.stat-bar{background:#a3dcba}.stat-bar.lower-bound::after{border-left-color:#a3dcba}}
+@media(max-width:720px){.stat-comparison{padding:11px 12px}.stat-track{height:15px}.stat-bar.lower-bound::after{border-top-width:6.5px;border-bottom-width:6.5px}}

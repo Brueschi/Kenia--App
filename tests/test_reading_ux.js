@@ -10,6 +10,11 @@ const list=run("markdown('1. Erstens\\n\\n   Erläuterung.\\n2. Zweitens\\n\\nAb
 assert.equal((list.match(/<ul>/g)||[]).length,1);assert.equal((list.match(/<li>/g)||[]).length,2);assert(list.includes('list-continuation'));
 const table=run("markdown('| Datum | Wert |\\n| --- | --- |\\n| 1985 | 3 % |\\n| Ende 1990 | über 60 % |')");
 assert(table.includes('<thead>')&&table.includes('<tbody>')&&table.includes('über 60 %')&&!table.includes('---'));
+const chart=run("markdown('| Zeitpunkt | Impfquote |\\n| --- | --- |\\n| 1985 | 3 % |\\n| Ende 1990 | über 60 % |')");
+assert(chart.includes('stat-comparison')&&chart.includes('width:3%')&&chart.includes('width:60%')&&chart.includes('lower-bound')&&chart.includes('über 60 %')&&chart.includes('Untergrenze')&&!chart.includes('<table>'));
+const invalid=run("markdown('| Zeitpunkt | Impfquote |\\n| --- | --- |\\n| 1985 | 103 % |\\n| Ende 1990 | über 60 % |')");
+assert(invalid.includes('<table>')&&!invalid.includes('stat-comparison'));
+
 const toc=run("navChapters(chapterSections(testSource), true)");
 assert.equal((toc.match(/data-section=/g)||[]).length,7);
 assert.equal((toc.match(/class=\"issue-toc\"/g)||[]).length,1);
