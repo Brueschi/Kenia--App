@@ -33,18 +33,6 @@
     {
       "id": "2026-11-09",
       "metadata": "briefings/2026-11-09.json"
-    },
-    {
-      "id": "testausgabe-01",
-      "metadata": "briefings/testausgabe-01.json"
-    },
-    {
-      "id": "testausgabe-02",
-      "metadata": "briefings/testausgabe-02.json"
-    },
-    {
-      "id": "testausgabe-03",
-      "metadata": "briefings/testausgabe-03.json"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "note": "Kapitelbilder nach Themen, Lizenz und Urheber direkt auf Commons-Dateiseiten geprüft. Kontextbilder, keine aktuelle Ereignisdokumentation.",
+  "version": 5,
+  "note": "Spezifische, quellen- und lizenzgeprüfte Porträts pro regulärer Ausgabe, Kontextbilder als solche gekennzeichnet. Keine unpassenden Standardbilder für Persönlichkeiten.",
   "default_cover": {
     "file": "Nairobi skyline.jpg",
     "alt": "Nairobi",
@@ -189,6 +189,110 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       }
+    },
+    "2026-12-28": {
+      "chapters": {
+        "5": {
+          "file": "Miriam Were in 2020.jpg",
+          "alt": "Miriam Were",
+          "caption": "Miriam Were bei einer Fachveranstaltung 2020 (Ausschnitt)",
+          "author": "Japanisches Kabinett, Public Relations Office",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "portrait": true
+        }
+      }
+    },
+    "2026-12-21": {
+      "chapters": {
+        "5": {
+          "file": "MEKATILILI WA MENZA MONUMENT.jpg",
+          "alt": "Denkmal für Mekatilili wa Menza",
+          "caption": "Denkmal bei der Mekatilili-wa-Menza-Kulturveranstaltung 2026; keine historische Fotografie",
+          "author": "Ntuibuatho",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "portrait": true
+        }
+      }
+    },
+    "2026-12-14": {
+      "chapters": {
+        "5": {
+          "file": "Wangari Maathai.jpg",
+          "alt": "Wangari Maathai",
+          "caption": "Wangari Maathai mit einer Auszeichnung, 2006",
+          "author": "Demosh",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "portrait": true
+        }
+      }
+    },
+    "2026-12-07": {
+      "chapters": {
+        "5": {
+          "file": "Njoki Ndungu.jpg",
+          "alt": "Njoki Ndung’u",
+          "caption": "Njoki Ndung’u, Aufnahme von 2022",
+          "author": "Cmwaura",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "portrait": true
+        }
+      }
+    },
+    "2026-11-30": {
+      "chapters": {
+        "5": {
+          "file": "Oginga Odinga. Nairobi. 1964. Photo by Swaran Singh.jpg",
+          "alt": "Oginga Odinga",
+          "caption": "Oginga Odinga in Nairobi, 1964",
+          "author": "Swaran Singh / Amarjit Chandan Archive",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "portrait": true
+        }
+      }
+    },
+    "2026-11-23": {
+      "chapters": {
+        "5": {
+          "file": "Pio Gama Pinto.jpg",
+          "alt": "Pio Gama Pinto",
+          "caption": "Pio Gama Pinto, vermutlich in den 1950er-Jahren",
+          "author": "Unbekannt; Pio Gama Pinto Gallery",
+          "license": "Gemeinfrei in Kenia laut Commons",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Pio_Gama_Pinto.jpg#Licensing",
+          "portrait": true
+        }
+      }
+    },
+    "2026-11-16": {
+      "chapters": {
+        "5": {
+          "file": "Wangari Maathai in 2001.jpg",
+          "alt": "Wangari Maathai",
+          "caption": "Wangari Maathai, Archivbild (2005 laut Beschreibung; Ausschnitt)",
+          "author": "Kingkongphoto & www.celebrity-photos.com",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "portrait": true
+        }
+      }
+    },
+    "2026-11-09": {
+      "chapters": {
+        "5": {
+          "file": "Tom Mboya 1962 (cropped).jpg",
+          "alt": "Tom Mboya",
+          "caption": "Tom Mboya, 1962 (Ausschnitt)",
+          "author": "Israeli Government Press Office, Fotograf",
+          "license": "Gemeinfrei in Israel laut Commons",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Tom_Mboya_1962_(cropped).jpg#Licensing",
+          "portrait": true
+        }
+      }
     }
   },
   "gallery": [
@@ -297,14 +401,6 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "caption": "Historische Aufnahme des Parlaments in Nairobi (1964) · Kontext-/Archivaufnahme, nicht aktuelles Ereignis"
-    },
-    "5": {
-      "file": "Kenyan parliament in Nairobi (3201224078).jpg",
-      "alt": "Historische Ansicht des kenianischen Parlaments (1973)",
-      "author": "mwanasimba",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "caption": "Historische Ansicht des kenianischen Parlaments (1973) · Kontext-/Archivaufnahme, nicht aktuelles Ereignis"
     },
     "6": {
       "file": "A view of Lake Victoria, Kisumu, Kenya.jpg",
