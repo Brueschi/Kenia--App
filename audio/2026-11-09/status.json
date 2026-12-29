@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "issue_id": "2026-11-09",
+  "source_sha256": "be93474a0b81b60816519c930832740eeb1a7b52289d98201d80170ae98a5e86",
+  "voice": "de_DE-thorsten-medium",
+  "assets": {
+    "kapitel-1.mp3": {
+      "state": "ready",
+      "source_sha256": "40166700e9ce2f7f75df9818280c9c0a01f0c0609fce9c47deac79d5edf47929",
+      "sha256": "e98e4da244aa210d9c33d07c20bdd96cdcef4076cce582994dee0021fca3f574",
+      "bytes": 1086109,
+      "duration": 135.663,
+      "legacy_verified": true
+    },
+    "kapitel-2.mp3": {
+      "state": "ready",
+      "source_sha256": "a8c27ceb3bbbe612fcaa2db72693bd9d4e5206741522f553610547156e2aaada",
+      "sha256": "f3f0c26d43995a66031faa5b9b0de47dc922b6e1f7cf5b35837ed06462fbbddd",
+      "bytes": 1008369,
+      "duration": 125.945,
+      "legacy_verified": true
+    },
+    "kapitel-3.mp3": {
+      "state": "ready",
+      "source_sha256": "174f49c50d15b65efde3b1e1310ca3c8b022b5107de5ecc35e14a017bf263aa7",
+      "sha256": "f002f877a75cf00d9fad374e45b980131ec5c31ccb1353fc1290a1bc2e0981f0",
+      "bytes": 1153610,
+      "duration": 144.103,
+      "legacy_verified": true
+    },
+    "kapitel-4.mp3": {
+      "state": "ready",
+      "source_sha256": "c67a3e92bec2c20f27a416bff7893552d9190fb11feacdee0dcd06cf261db06e",
+      "sha256": "54b555b7a2b0ae11b806f2e3265ea02fc473916a82fae223df1a657b05ea6bc0",
+      "bytes": 853724,
+      "duration": 106.626,
+      "legacy_verified": true
+    },
+    "kapitel-5.mp3": {
+      "state": "ready",
+      "source_sha256": "eeafcf519bca549c22ca3f5d19fcc07fb6fdc4b1b18f47e8323f8fb40c36b266",
+      "sha256": "a6f64428421dde37980b4049832fdfa5aaf81441f5054abf84cb9edff9429dee",
+      "bytes": 1006279,
+      "duration": 125.678,
+      "legacy_verified": true
+    },
+    "kapitel-6.mp3": {
+      "state": "ready",
+      "source_sha256": "81fcbd4acf2c10cad8f55cc6b95c77f7f41bf227e3ed6adac2d4fa4b794cb699",
+      "sha256": "0aa25f86bf9a85967399858e87a4c544f203e69aa1a3a35fabc2926737099eed",
+      "bytes": 2617512,
+      "duration": 327.1,
+      "legacy_verified": true
+    },
+    "gesamtausgabe.mp3": {
+      "state": "ready",
+      "source_sha256": "6c0ea236f75a08dabd6f77629f50d1010651d79820eeeb36ff056824785809b1",
+      "sha256": "0a8fa55e6ea7e6138f672f413649efae0e073ed8fe9c7184336057b6fe29560d",
+      "bytes": 7724343,
+      "duration": 965.454,
+      "legacy_verified": true
+    }
+  },
+  "state": "ready"
+}
